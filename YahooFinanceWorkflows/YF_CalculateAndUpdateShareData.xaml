@@ -107,7 +107,7 @@
       <AssemblyReference>UiPath.Excel</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence DisplayName="FY_CalculateShareData" sap:VirtualizedContainerService.HintSize="1281,4385" sap2010:WorkflowViewState.IdRef="Sequence_1">
+  <Sequence DisplayName="FY_CalculateShareData" sap:VirtualizedContainerService.HintSize="1281,5712" sap2010:WorkflowViewState.IdRef="Sequence_1">
     <Sequence.Variables>
       <Variable x:TypeArguments="sd:DataTable" Name="dtCleansedData" />
       <Variable x:TypeArguments="x:Double" Name="dblAverageClose" />
@@ -127,22 +127,22 @@
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
     <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="674,175" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Info" Message="[&quot;Workflow YF_CalculateAndUpdateShareData Begin.&quot;]" />
-    <TryCatch DisplayName="Try Catch" sap:VirtualizedContainerService.HintSize="674,4021" sap2010:WorkflowViewState.IdRef="TryCatch_1">
+    <TryCatch DisplayName="Try Catch" sap:VirtualizedContainerService.HintSize="674,5348" sap2010:WorkflowViewState.IdRef="TryCatch_1">
       <TryCatch.Try>
-        <Sequence DisplayName="Try" sap:VirtualizedContainerService.HintSize="672,2396" sap2010:WorkflowViewState.IdRef="Sequence_3">
+        <Sequence DisplayName="Try" sap:VirtualizedContainerService.HintSize="672,3723" sap2010:WorkflowViewState.IdRef="Sequence_3">
           <sap:WorkflowViewStateService.ViewState>
             <scg:Dictionary x:TypeArguments="x:String, x:Object">
               <x:Boolean x:Key="IsExpanded">True</x:Boolean>
             </scg:Dictionary>
           </sap:WorkflowViewStateService.ViewState>
-          <Sequence DisplayName="Try Sequence" sap:VirtualizedContainerService.HintSize="638,2336" sap2010:WorkflowViewState.IdRef="Sequence_6">
+          <Sequence DisplayName="Try Sequence" sap:VirtualizedContainerService.HintSize="638,3663" sap2010:WorkflowViewState.IdRef="Sequence_6">
             <sap:WorkflowViewStateService.ViewState>
               <scg:Dictionary x:TypeArguments="x:String, x:Object">
                 <x:Boolean x:Key="IsExpanded">True</x:Boolean>
               </scg:Dictionary>
             </sap:WorkflowViewStateService.ViewState>
-            <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="450,175" sap2010:WorkflowViewState.IdRef="LogMessage_4" Level="Info" Message="[&quot;Total Rows to Calculate Data From: &quot;+in_CompanySharePriceHistoryDataTable.RowCount.ToString]" />
-            <Assign DisplayName="Assign - Clean the Dividend Data Rows" sap:VirtualizedContainerService.HintSize="450,175" sap2010:WorkflowViewState.IdRef="Assign_8">
+            <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="604,175" sap2010:WorkflowViewState.IdRef="LogMessage_4" Level="Info" Message="[&quot;Total Rows to Calculate Data From: &quot;+in_CompanySharePriceHistoryDataTable.RowCount.ToString]" />
+            <Assign DisplayName="Assign - Clean the Dividend Data Rows" sap:VirtualizedContainerService.HintSize="604,175" sap2010:WorkflowViewState.IdRef="Assign_8">
               <Assign.To>
                 <OutArgument x:TypeArguments="sd:DataTable">[dtCleansedData]</OutArgument>
               </Assign.To>
@@ -153,8 +153,8 @@
                ).CopyToDataTable()]</InArgument>
               </Assign.Value>
             </Assign>
-            <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="450,175" sap2010:WorkflowViewState.IdRef="LogMessage_5" Level="Info" Message="[&quot;Cleansed Data Row Count After Removing Dividend Rows: &quot;+dtCleansedData.RowCount.ToString]" />
-            <Assign DisplayName="Assign - Calculate the Average Price" sap:VirtualizedContainerService.HintSize="450,175" sap2010:WorkflowViewState.IdRef="Assign_3">
+            <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="604,175" sap2010:WorkflowViewState.IdRef="LogMessage_5" Level="Info" Message="[&quot;Cleansed Data Row Count After Removing Dividend Rows: &quot;+dtCleansedData.RowCount.ToString]" />
+            <Assign DisplayName="Assign - Calculate the Average Price" sap:VirtualizedContainerService.HintSize="604,175" sap2010:WorkflowViewState.IdRef="Assign_3">
               <Assign.To>
                 <OutArgument x:TypeArguments="x:Double">[dblAverageClose]</OutArgument>
               </Assign.To>
@@ -164,8 +164,8 @@
 					)]</InArgument>
               </Assign.Value>
             </Assign>
-            <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="450,175" sap2010:WorkflowViewState.IdRef="LogMessage_6" Level="Info" Message="[&quot;Average Share Price: &quot;+dblAverageClose.ToString]" />
-            <Sequence DisplayName="Sequence - Obtain Latest Data" sap:VirtualizedContainerService.HintSize="450,57" sap2010:WorkflowViewState.IdRef="Sequence_16">
+            <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="604,175" sap2010:WorkflowViewState.IdRef="LogMessage_6" Level="Info" Message="[&quot;Average Share Price: &quot;+dblAverageClose.ToString]" />
+            <Sequence DisplayName="Sequence - Obtain Latest Data" sap:VirtualizedContainerService.HintSize="604,57" sap2010:WorkflowViewState.IdRef="Sequence_16">
               <sap:WorkflowViewStateService.ViewState>
                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                   <x:Boolean x:Key="IsExpanded">False</x:Boolean>
@@ -191,7 +191,7 @@
                 </Assign.Value>
               </Assign>
             </Sequence>
-            <Sequence DisplayName="Sequence - Obtain Highest Data" sap:VirtualizedContainerService.HintSize="450,57" sap2010:WorkflowViewState.IdRef="Sequence_14">
+            <Sequence DisplayName="Sequence - Obtain Highest Data" sap:VirtualizedContainerService.HintSize="604,57" sap2010:WorkflowViewState.IdRef="Sequence_14">
               <sap:WorkflowViewStateService.ViewState>
                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                   <x:Boolean x:Key="IsExpanded">False</x:Boolean>
@@ -227,10 +227,10 @@
               </Assign>
               <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="416,166" sap2010:WorkflowViewState.IdRef="LogMessage_7" Level="Info" Message="[&quot;Highest Closing Price was &quot;+dblMaxClose.ToString+&quot; on &quot;+strMaxDate]" />
             </Sequence>
-            <Sequence DisplayName="Sequence - Obtain Lowest Data" sap:VirtualizedContainerService.HintSize="450,783" sap2010:WorkflowViewState.IdRef="Sequence_15">
+            <Sequence DisplayName="Sequence - Obtain Lowest Data" sap:VirtualizedContainerService.HintSize="604,57" sap2010:WorkflowViewState.IdRef="Sequence_15">
               <sap:WorkflowViewStateService.ViewState>
                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                  <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+                  <x:Boolean x:Key="IsExpanded">False</x:Boolean>
                   <x:Boolean x:Key="IsPinned">False</x:Boolean>
                 </scg:Dictionary>
               </sap:WorkflowViewStateService.ViewState>
@@ -262,27 +262,27 @@
               </Assign>
               <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="416,166" sap2010:WorkflowViewState.IdRef="LogMessage_11" Level="Info" Message="[&quot;Lowest Closing Price was &quot;+dblMinClose.ToString+&quot; on &quot;+strMinDate]" />
             </Sequence>
-            <Sequence DisplayName="Sequence - Update Data into Excel File" sap:VirtualizedContainerService.HintSize="450,481" sap2010:WorkflowViewState.IdRef="Sequence_17">
+            <Sequence DisplayName="Sequence - Update Data into Excel File" sap:VirtualizedContainerService.HintSize="604,2534" sap2010:WorkflowViewState.IdRef="Sequence_17">
               <sap:WorkflowViewStateService.ViewState>
                 <scg:Dictionary x:TypeArguments="x:String, x:Object">
                   <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                   <x:Boolean x:Key="IsPinned">False</x:Boolean>
                 </scg:Dictionary>
               </sap:WorkflowViewStateService.ViewState>
-              <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="416,175" sap2010:WorkflowViewState.IdRef="LogMessage_12" Level="Info" Message="[&quot;Update Captured Data into Output Excel File&quot;]" />
-              <ueab:ExcelProcessScopeX DisplayAlerts="{x:Null}" ExistingProcessAction="{x:Null}" FileConflictResolution="{x:Null}" LaunchMethod="{x:Null}" LaunchTimeout="{x:Null}" MacroSettings="{x:Null}" ProcessMode="{x:Null}" DisplayName="Excel Process Scope" sap:VirtualizedContainerService.HintSize="416,57" sap2010:WorkflowViewState.IdRef="ExcelProcessScopeX_1" ShowExcelWindow="False">
+              <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="570,175" sap2010:WorkflowViewState.IdRef="LogMessage_12" Level="Info" Message="[&quot;Update Captured Data into Output Excel File&quot;]" />
+              <ueab:ExcelProcessScopeX DisplayAlerts="{x:Null}" ExistingProcessAction="{x:Null}" FileConflictResolution="{x:Null}" LaunchMethod="{x:Null}" LaunchTimeout="{x:Null}" MacroSettings="{x:Null}" ProcessMode="{x:Null}" DisplayName="Excel Process Scope" sap:VirtualizedContainerService.HintSize="570,2110" sap2010:WorkflowViewState.IdRef="ExcelProcessScopeX_1" ShowExcelWindow="False">
                 <ueab:ExcelProcessScopeX.Body>
                   <ActivityAction x:TypeArguments="ui:IExcelProcess">
                     <ActivityAction.Argument>
                       <DelegateInArgument x:TypeArguments="ui:IExcelProcess" Name="ExcelProcessScopeTag" />
                     </ActivityAction.Argument>
-                    <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="536,1991" sap2010:WorkflowViewState.IdRef="Sequence_18">
+                    <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="536,1951" sap2010:WorkflowViewState.IdRef="Sequence_18">
                       <sap:WorkflowViewStateService.ViewState>
                         <scg:Dictionary x:TypeArguments="x:String, x:Object">
                           <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                         </scg:Dictionary>
                       </sap:WorkflowViewStateService.ViewState>
-                      <ueab:ExcelApplicationCard Password="{x:Null}" ReadFormatting="{x:Null}" SensitivityLabel="{x:Null}" CreateNewFile="False" DisplayName="Use Excel File" sap:VirtualizedContainerService.HintSize="502,1931" sap2010:WorkflowViewState.IdRef="ExcelApplicationCard_1" ResizeWindow="None" SensitivityOperation="None" WorkbookPath="[in_OutputExcelFilePath]">
+                      <ueab:ExcelApplicationCard Password="{x:Null}" ReadFormatting="{x:Null}" SensitivityLabel="{x:Null}" CreateNewFile="False" DisplayName="Use Excel File" sap:VirtualizedContainerService.HintSize="502,1891" sap2010:WorkflowViewState.IdRef="ExcelApplicationCard_1" ResizeWindow="None" SensitivityOperation="None" WorkbookPath="[in_OutputExcelFilePath]">
                         <ueab:ExcelApplicationCard.Body>
                           <ActivityAction x:TypeArguments="ue:IWorkbookQuickHandle">
                             <ActivityAction.Argument>
@@ -294,14 +294,14 @@
                                   <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                 </scg:Dictionary>
                               </sap:WorkflowViewStateService.ViewState>
-                              <ueab:WriteCellX Cell="[Excel.Sheet(&quot;Report&quot;).Cell(&quot;C&quot;+in_ExcelRowNumber)]" DisplayName="Write Cell - Latest Price" sap:VirtualizedContainerService.HintSize="434,193" sap2010:WorkflowViewState.IdRef="WriteCellX_1" Value="[CStr(dblLatestClose)]" />
-                              <ueab:WriteCellX Cell="[Excel.Sheet(&quot;Report&quot;).Cell(&quot;D&quot;+in_ExcelRowNumber)]" DisplayName="Write Cell - Average Price" sap:VirtualizedContainerService.HintSize="434,193" sap2010:WorkflowViewState.IdRef="WriteCellX_2" Value="[CStr(dblAverageClose)]" />
-                              <ueab:WriteCellX Cell="[Excel.Sheet(&quot;Report&quot;).Cell(&quot;E&quot;+in_ExcelRowNumber)]" DisplayName="Write Cell - Highest Price" sap:VirtualizedContainerService.HintSize="434,193" sap2010:WorkflowViewState.IdRef="WriteCellX_3" Value="[CStr(dblMaxClose)]" />
-                              <ueab:WriteCellX Cell="[Excel.Sheet(&quot;Report&quot;).Cell(&quot;F&quot;+in_ExcelRowNumber)]" DisplayName="Write Cell - Highest Price Date" sap:VirtualizedContainerService.HintSize="434,193" sap2010:WorkflowViewState.IdRef="WriteCellX_4" Value="[strMaxDate]" />
-                              <ueab:WriteCellX Cell="[Excel.Sheet(&quot;Report&quot;).Cell(&quot;G&quot;+in_ExcelRowNumber)]" DisplayName="Write Cell - Lowest Price" sap:VirtualizedContainerService.HintSize="434,193" sap2010:WorkflowViewState.IdRef="WriteCellX_5" Value="[CStr(dblMinClose)]" />
-                              <ueab:WriteCellX Cell="[Excel.Sheet(&quot;Report&quot;).Cell(&quot;H&quot;+in_ExcelRowNumber)]" DisplayName="Write Cell - Lowest Price Date" sap:VirtualizedContainerService.HintSize="434,193" sap2010:WorkflowViewState.IdRef="WriteCellX_6" Value="[strMinDate]" />
-                              <ueab:WriteCellX Cell="[Excel.Sheet(&quot;Report&quot;).Cell(&quot;I&quot;+in_ExcelRowNumber)]" DisplayName="Write Cell - Status" sap:VirtualizedContainerService.HintSize="434,193" sap2010:WorkflowViewState.IdRef="WriteCellX_7" Value="[&quot;Success&quot;]" />
-                              <ueab:WriteCellX Cell="[Excel.Sheet(&quot;Report&quot;).Cell(&quot;J&quot;+in_ExcelRowNumber)]" DisplayName="Write Cell - Error" sap:VirtualizedContainerService.HintSize="434,184" sap2010:WorkflowViewState.IdRef="WriteCellX_8" Value="[&quot;NA&quot;]" />
+                              <ueab:WriteCellX Cell="[Excel.Sheet(&quot;StockTracker&quot;).Cell(&quot;C&quot;+in_ExcelRowNumber)]" DisplayName="Write Cell - Latest Price" sap:VirtualizedContainerService.HintSize="434,193" sap2010:WorkflowViewState.IdRef="WriteCellX_1" Value="[CStr(dblLatestClose)]" />
+                              <ueab:WriteCellX Cell="[Excel.Sheet(&quot;StockTracker&quot;).Cell(&quot;D&quot;+in_ExcelRowNumber)]" DisplayName="Write Cell - Average Price" sap:VirtualizedContainerService.HintSize="434,193" sap2010:WorkflowViewState.IdRef="WriteCellX_2" Value="[CStr(dblAverageClose)]" />
+                              <ueab:WriteCellX Cell="[Excel.Sheet(&quot;StockTracker&quot;).Cell(&quot;E&quot;+in_ExcelRowNumber)]" DisplayName="Write Cell - Highest Price" sap:VirtualizedContainerService.HintSize="434,193" sap2010:WorkflowViewState.IdRef="WriteCellX_3" Value="[CStr(dblMaxClose)]" />
+                              <ueab:WriteCellX Cell="[Excel.Sheet(&quot;StockTracker&quot;).Cell(&quot;F&quot;+in_ExcelRowNumber)]" DisplayName="Write Cell - Highest Price Date" sap:VirtualizedContainerService.HintSize="434,193" sap2010:WorkflowViewState.IdRef="WriteCellX_4" Value="[strMaxDate]" />
+                              <ueab:WriteCellX Cell="[Excel.Sheet(&quot;StockTracker&quot;).Cell(&quot;G&quot;+in_ExcelRowNumber)]" DisplayName="Write Cell - Lowest Price" sap:VirtualizedContainerService.HintSize="434,193" sap2010:WorkflowViewState.IdRef="WriteCellX_5" Value="[CStr(dblMinClose)]" />
+                              <ueab:WriteCellX Cell="[Excel.Sheet(&quot;StockTracker&quot;).Cell(&quot;H&quot;+in_ExcelRowNumber)]" DisplayName="Write Cell - Lowest Price Date" sap:VirtualizedContainerService.HintSize="434,193" sap2010:WorkflowViewState.IdRef="WriteCellX_6" Value="[strMinDate]" />
+                              <ueab:WriteCellX Cell="[Excel.Sheet(&quot;StockTracker&quot;).Cell(&quot;I&quot;+in_ExcelRowNumber)]" DisplayName="Write Cell - Status" sap:VirtualizedContainerService.HintSize="434,193" sap2010:WorkflowViewState.IdRef="WriteCellX_7" Value="[&quot;Success&quot;]" />
+                              <ueab:WriteCellX Cell="[Excel.Sheet(&quot;StockTracker&quot;).Cell(&quot;J&quot;+in_ExcelRowNumber)]" DisplayName="Write Cell - Error" sap:VirtualizedContainerService.HintSize="434,184" sap2010:WorkflowViewState.IdRef="WriteCellX_8" Value="[&quot;NA&quot;]" />
                             </Sequence>
                           </ActivityAction>
                         </ueab:ExcelApplicationCard.Body>
@@ -311,12 +311,12 @@
                 </ueab:ExcelProcessScopeX.Body>
                 <sap:WorkflowViewStateService.ViewState>
                   <scg:Dictionary x:TypeArguments="x:String, x:Object">
-                    <x:Boolean x:Key="IsExpanded">False</x:Boolean>
+                    <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                     <x:Boolean x:Key="IsPinned">False</x:Boolean>
                   </scg:Dictionary>
                 </sap:WorkflowViewStateService.ViewState>
               </ueab:ExcelProcessScopeX>
-              <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="416,166" sap2010:WorkflowViewState.IdRef="LogMessage_13" Level="Info" Message="[&quot;Data updated into Output Excel File&quot;]" />
+              <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="570,166" sap2010:WorkflowViewState.IdRef="LogMessage_13" Level="Info" Message="[&quot;Data updated into Output Excel File&quot;]" />
             </Sequence>
           </Sequence>
         </Sequence>
@@ -374,8 +374,8 @@
                                       <x:Boolean x:Key="IsExpanded">True</x:Boolean>
                                     </scg:Dictionary>
                                   </sap:WorkflowViewStateService.ViewState>
-                                  <ueab:WriteCellX Cell="[Excel.Sheet(&quot;Report&quot;).Cell(&quot;I&quot;+in_ExcelRowNumber)]" DisplayName="Write Cell - Status" sap:VirtualizedContainerService.HintSize="434,193" sap2010:WorkflowViewState.IdRef="WriteCellX_15" Value="[&quot;Failed&quot;]" />
-                                  <ueab:WriteCellX Cell="[Excel.Sheet(&quot;Report&quot;).Cell(&quot;J&quot;+in_ExcelRowNumber)]" DisplayName="Write Cell - Error" sap:VirtualizedContainerService.HintSize="434,184" sap2010:WorkflowViewState.IdRef="WriteCellX_16" Value="[exception.ToString]" />
+                                  <ueab:WriteCellX Cell="[Excel.Sheet(&quot;StockTracker&quot;).Cell(&quot;I&quot;+in_ExcelRowNumber)]" DisplayName="Write Cell - Status" sap:VirtualizedContainerService.HintSize="434,193" sap2010:WorkflowViewState.IdRef="WriteCellX_15" Value="[&quot;Failed&quot;]" />
+                                  <ueab:WriteCellX Cell="[Excel.Sheet(&quot;StockTracker&quot;).Cell(&quot;J&quot;+in_ExcelRowNumber)]" DisplayName="Write Cell - Error" sap:VirtualizedContainerService.HintSize="434,184" sap2010:WorkflowViewState.IdRef="WriteCellX_16" Value="[exception.ToString]" />
                                 </Sequence>
                               </ActivityAction>
                             </ueab:ExcelApplicationCard.Body>
